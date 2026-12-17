@@ -1,0 +1,290 @@
+# Copyright (C) Tributia
+# This file is distributed under the GPL-2.0-or-later license.
+msgid ""
+msgstr ""
+"Project-Id-Version: tributia-canarias-ceuta-melilla\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: tributia-canarias-ceuta-melilla\n"
+"Language: oci\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: includes/admin/class-settings-page.php:57
+msgid "Canarias, Ceuta y Melilla"
+msgstr "Canàries, Ceuta e Melilla"
+
+#: includes/admin/class-settings-page.php:68
+msgid "Peninsula and Balearic Islands"
+msgstr "Peninsula e Baleares"
+
+#: includes/admin/class-settings-page.php:69
+msgid "Canary Islands"
+msgstr "Canàries"
+
+#: includes/admin/class-settings-page.php:70 includes/class-destination-checks.php:126
+msgid "Ceuta"
+msgstr "Ceuta"
+
+#: includes/admin/class-settings-page.php:71 includes/class-destination-checks.php:127
+msgid "Melilla"
+msgstr "Melilla"
+
+#: includes/admin/class-settings-page.php:88
+msgid "Your store calculates taxes with the billing address or the store address (WooCommerce → Settings → Tax → Calculate tax based on). The plugin uses that same address for the tax, the customs notice and the shipping limits, even when the goods are shipped elsewhere."
+msgstr "Era tua botiga calcule es impòsti damb era adreça de facturacion o damb era dera botiga (WooCommerce → Paramètres → Impòsti → Calcular es impòsti segontes). Eth plugin utilize aguesta madeisha adreça entar impòst, er avís de doana e es limits d'enviament, maugrat que es mercaderies se manden a un aute lòc."
+
+#: includes/admin/class-settings-page.php:95
+msgid "Canary Islands, Ceuta and Melilla"
+msgstr "Canàries, Ceuta e Melilla"
+
+#: includes/admin/class-settings-page.php:96
+msgid "This tool helps you apply taxes in WooCommerce, but it does not replace the advice of a tax adviser. Review the settings with your adviser."
+msgstr "Aguesta aisina ajude a aplicar impòsti en WooCommerce, mès non substituís er assessorament d'un gestor o conselhèr fiscau. Revisa era configuracion damb eth tòn conselhèr."
+
+#: includes/admin/class-settings-page.php:96
+msgid "Depending on where your store is based and where the goods are delivered, the plugin keeps VAT, applies IGIC or IPSI instead, or sells without tax (exempt, like an export: the buyer pays the import taxes at customs)."
+msgstr "Segontes a on ei eth sèti dera tua botiga e a on se manden es mercaderies, eth plugin mantie er IVA, aplique IGIC o IPSI en sòn lòc o ven sense impòst (exempt, coma ua exportacion: eth crompaire page es impòsti d'importacion ena doana)."
+
+#: includes/admin/class-settings-page.php:101
+msgid "Store tax address"
+msgstr "Sèti fiscau dera botiga"
+
+#. translators: %s: detected region.
+#: includes/admin/class-settings-page.php:103
+#, php-format
+msgid "Now: %s."
+msgstr "Ara: %s."
+
+#: includes/admin/class-settings-page.php:105
+msgid "Automatic (from the store address in WooCommerce → Settings → General)"
+msgstr "Automatica (segontes era adreça dera botiga en WooCommerce → Reglatges → Generaus)"
+
+#: includes/admin/class-settings-page.php:110
+msgid "VAT (your WooCommerce tax rates)"
+msgstr "IVA (es tues tarifes d'impòsti de WooCommerce)"
+
+#: includes/admin/class-settings-page.php:111
+msgid "Exempt (no tax, customs notice)"
+msgstr "Exempt (sense impòst, avís de doana)"
+
+#: includes/admin/class-settings-page.php:112
+msgid "IGIC"
+msgstr "IGIC"
+
+#: includes/admin/class-settings-page.php:113
+msgid "IPSI of the destination city"
+msgstr "IPSI dera ciutat de destinacion"
+
+#. translators: %s: destination region.
+#: includes/admin/class-settings-page.php:120
+#, php-format
+msgid "Sales to %s"
+msgstr "Vendes a %s"
+
+#: includes/admin/class-settings-page.php:128 includes/admin/class-settings-page.php:188 includes/class-admin-notices.php:65
+msgid "Standard rate"
+msgstr "Tarifa estandard"
+
+#: includes/admin/class-settings-page.php:135
+msgid "Tax classes not handled"
+msgstr "Classes d'impòst excludides"
+
+#: includes/admin/class-settings-page.php:136
+msgid "Products of these tax classes (for example e-books or services) keep your WooCommerce tax rates in every destination."
+msgstr "Es produits d'aguestes classes d'impòst (per exemple, libres electronics o servicis) consèrven es tues tarifes d'impòsti de WooCommerce en quinsevolh destinacion."
+
+#: includes/admin/class-settings-page.php:144
+msgid "Name of the IGIC tax lines"
+msgstr "Nòm des linhes d'IGIC"
+
+#: includes/admin/class-settings-page.php:151
+msgid "Name of the IPSI tax lines"
+msgstr "Nòm des linhes d'IPSI"
+
+#: includes/admin/class-settings-page.php:161
+#, php-format
+msgid "IGIC rates (%)"
+msgstr "Tipes d'IGIC (%)"
+
+#: includes/admin/class-settings-page.php:161
+msgid "Defaults by the VAT rate of each tax class. IGIC categories do not match VAT ones exactly: review each class with your adviser."
+msgstr "Valors per defaut segontes eth tipe d'IVA de cada classa d'impòst. Es categories der IGIC non coincidissen exactament damb eres der IVA: revisa cada classa damb eth tòn conselhèr."
+
+#: includes/admin/class-settings-page.php:162
+#, php-format
+msgid "IPSI Ceuta rates (%)"
+msgstr "Tipes d'IPSI de Ceuta (%)"
+
+#: includes/admin/class-settings-page.php:162 includes/admin/class-settings-page.php:163
+msgid "IPSI rates are set by the city every year: there are no defaults. Leave them empty if you do not sell with IPSI."
+msgstr "Es tipes d'IPSI les fixe cada ciutat cada an: non i a valors per defaut. Deisha-les en blanc se non vens damb IPSI."
+
+#: includes/admin/class-settings-page.php:163
+#, php-format
+msgid "IPSI Melilla rates (%)"
+msgstr "Tipes d'IPSI de Melilla (%)"
+
+#: includes/admin/class-settings-page.php:166
+#, php-format
+msgid "For VAT 21 % classes"
+msgstr "Classes damb IVA deth 21 %"
+
+#: includes/admin/class-settings-page.php:167
+#, php-format
+msgid "For VAT 10 % classes"
+msgstr "Classes damb IVA deth 10 %"
+
+#: includes/admin/class-settings-page.php:168
+#, php-format
+msgid "For VAT 4 % classes"
+msgstr "Classes damb IVA deth 4 %"
+
+#: includes/admin/class-settings-page.php:169
+#, php-format
+msgid "For VAT 0 % classes"
+msgstr "Classes damb IVA deth 0 %"
+
+#: includes/admin/class-settings-page.php:170
+msgid "Tobacco (classes named \"tabaco\" or \"tobacco\")"
+msgstr "Tabac (classes nomentades «tabaco» o «tobacco»)"
+
+#. translators: %s: tax class name.
+#: includes/admin/class-settings-page.php:195
+#, php-format
+msgid "Class: %s"
+msgstr "Classa: %s"
+
+#: includes/admin/class-settings-page.php:196
+msgid "not configured"
+msgstr "sense configurar"
+
+#: includes/admin/class-settings-page.php:210
+msgid "Checkout"
+msgstr "Finalizar crompa"
+
+#: includes/admin/class-settings-page.php:215
+msgid "Customs notice"
+msgstr "Avís de doana"
+
+#: includes/admin/class-settings-page.php:216
+msgid "Show a notice in the cart and checkout when the goods leave the store territory"
+msgstr "Mostrar un avís en carret e en checkout quan es mercaderies gessen deth territòri dera botiga"
+
+#: includes/admin/class-settings-page.php:222
+msgid "Notice text"
+msgstr "Tèxte der avís"
+
+#: includes/admin/class-settings-page.php:223 includes/class-destination-checks.php:82
+msgid "Your order may have customs costs or import taxes payable by the recipient."
+msgstr "Era tua comanda pòt auer despenses de doana o impòsti d'importacion a cargue deth destinatari."
+
+#: includes/admin/class-settings-page.php:230
+msgid "Address check"
+msgstr "Comprovacion dera adreça"
+
+#: includes/admin/class-settings-page.php:231
+msgid "Do not accept orders whose postcode and province belong to different territories (for example a Canary Islands postcode with a peninsula province)"
+msgstr "Non acceptar comandes damb còdi postau e província de territòris diferents (per exemple, un còdi postau de Canàries damb ua província dera peninsula)"
+
+#: includes/admin/class-settings-page.php:242
+msgid "Shipping limits"
+msgstr "Limits d'enviament"
+
+#: includes/admin/class-settings-page.php:243
+msgid "Optional limits for orders that leave the store territory."
+msgstr "Limits opcionaus entàs comandes que gessen deth territòri dera botiga."
+
+#. translators: %s: destination region.
+#: includes/admin/class-settings-page.php:254
+#, php-format
+msgid "Maximum order to %s (€)"
+msgstr "Comanda maxima a %s (€)"
+
+#: includes/admin/class-settings-page.php:255
+msgid "Order total, including shipping and taxes."
+msgstr "Totau dera comanda, damb enviament e impòsti."
+
+#: includes/admin/class-settings-page.php:256
+msgid "no limit"
+msgstr "sense limit"
+
+#. translators: %s: destination region.
+#: includes/admin/class-settings-page.php:265
+#, php-format
+msgid "Categories not shipped to %s"
+msgstr "Categories que non s'envien a %s"
+
+#: includes/admin/class-settings-page.php:279
+msgid "More free tools for Spanish stores"
+msgstr "Mès aisines gratuïtes entà botigues espanhòles"
+
+#: includes/admin/class-settings-page.php:317
+msgid "Tributia Datos fiscales: NIF, CIF y NIE for WooCommerce"
+msgstr "Tributia Donades fiscaus: NIF, CIF e NIE entà WooCommerce"
+
+#: includes/admin/class-settings-page.php:318
+msgid "Tributia Recargo de Equivalencia for WooCommerce"
+msgstr "Tributia Recargue d'Equivaléncia entà WooCommerce"
+
+#: includes/admin/class-settings-page.php:319
+msgid "Tributia Exportación para la gestoría for WooCommerce (sales invoice book and tax summary)"
+msgstr "Tributia Exportacion entara gestoria entà WooCommerce (libre de factures emetudes e resum d'impòsti)"
+
+#. translators: %s: support e-mail address (link).
+#: includes/admin/class-settings-page.php:328
+#, php-format
+msgid "Questions or problems? Write to %s."
+msgstr "Dobtes o problèmes? Escriu a %s."
+
+#. translators: 1: IGIC or IPSI, 2: tax class names.
+#: includes/class-admin-notices.php:81
+#, php-format
+msgid "Tributia Canarias, Ceuta y Melilla: the %1$s rate of these tax classes is not configured: %2$s. Your WooCommerce tax rates are applied to them instead."
+msgstr "Tributia Canarias, Ceuta y Melilla: eth tipe d'%1$s d'aguestes classes d'impòst non ei configurat: %2$s. En sòn lòc s'i apliquen es tues tarifes d'impòsti de WooCommerce."
+
+#: includes/class-admin-notices.php:87
+msgid "Configure rates"
+msgstr "Configurar es tipes"
+
+#: includes/class-destination-checks.php:99
+msgid "The postcode is not a valid Spanish postcode. Please check the address: taxes depend on it."
+msgstr "Eth còdi postau non ei un còdi postau espanhòu valid. Revisa era adreça: es impòsti ne depenen."
+
+#: includes/class-destination-checks.php:105
+msgid "The postcode does not match the province (for example, a Canary Islands postcode with a peninsula province). Please check the address: taxes depend on it."
+msgstr "Eth còdi postau non correspon ara província (per exemple, un còdi postau de Canàries damb ua província dera peninsula). Revisa era adreça: es impòsti ne depenen."
+
+#: includes/class-destination-checks.php:125
+msgid "the Canary Islands"
+msgstr "Canàries"
+
+#. translators: 1: destination, 2: maximum amount.
+#: includes/class-destination-checks.php:136
+#, php-format
+msgid "Orders to %1$s cannot exceed %2$s €."
+msgstr "Es comandes a %1$s non pòden passar de %2$s €."
+
+#. translators: 1: destination, 2: product names.
+#: includes/class-destination-checks.php:155
+#, php-format
+msgid "These products cannot be shipped to %1$s: %2$s."
+msgstr "Aguesti produits non se pòden enviar a %1$s: %2$s."
+
+#: includes/class-plugin.php:30
+msgid "Tributia Canarias, Ceuta y Melilla for WooCommerce needs WooCommerce to be installed and active."
+msgstr "Tributia Canàries, Ceuta e Melilla a besonh que WooCommerce sigue installat e actiu."
+
+#: includes/class-plugin.php:116
+msgid "Settings"
+msgstr "Reglatges"
+
+#. Plugin Name of the plugin
+#: tributia-canarias-ceuta-melilla.php
+msgid "Tributia Canarias, Ceuta y Melilla for WooCommerce"
+msgstr "Tributia Canàries, Ceuta e Melilla entà WooCommerce"
+
+#. Description of the plugin
+#: tributia-canarias-ceuta-melilla.php
+msgid "Applies IGIC, IPSI or the VAT exemption to sales between the Spanish peninsula, the Canary Islands, Ceuta and Melilla, with customs notice and shipping limits."
+msgstr "Aplique er IGIC, er IPSI o era exempcion d'IVA enes vendes entre era peninsula, Canàries, Ceuta e Melilla, damb avís de doana e limits d'enviament."
